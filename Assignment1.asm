@@ -1,0 +1,8 @@
+ORG 0000H
+
+ADD A, #0x13
+MOV B, #0x35
+MUL AB
+
+
+END
